@@ -1,0 +1,8 @@
+{
+  "name": "AdMoment AI Studio",
+  "description": "A powerful suite for creating 8-second moment-based advertisements, AI storyboards, and comics using the latest Gemini 3 and Veo models.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
